@@ -9,7 +9,7 @@ import (
 
 	"github.com/joho/godotenv"
 
-	"github.com/mytheresa/go-hiring-challenge/internal/platform/database"
+	"github.com/mytheresa/internal/platform/database"
 )
 
 func main() {
@@ -34,7 +34,6 @@ func main() {
 		log.Fatalf("reading directory failed: %v", err)
 	}
 
-	// Filter and sort .sql files
 	var sqlFiles []os.DirEntry
 	for _, file := range files {
 		if !file.IsDir() && strings.HasSuffix(file.Name(), ".sql") {

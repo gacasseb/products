@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/mytheresa/go-hiring-challenge/internal/api"
+	"github.com/mytheresa/internal/api"
 )
 
 type CategoryRepository interface {

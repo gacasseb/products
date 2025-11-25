@@ -6,7 +6,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/mytheresa/go-hiring-challenge/internal/categories"
+	"github.com/mytheresa/internal/categories"
 	"github.com/shopspring/decimal"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
@@ -136,4 +136,3 @@ func TestHandleGetByCode_Success(t *testing.T) {
 	assert.Equal(t, 12.00, resp.Variants[0].Price)
 	assert.Equal(t, 10.00, resp.Variants[1].Price) // Inherited
 }
-

@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/mytheresa/go-hiring-challenge/internal/api"
+	"github.com/mytheresa/internal/api"
 )
 
 type Response struct {
@@ -52,7 +52,6 @@ func NewCatalogHandler(r ProductRepository) *CatalogHandler {
 }
 
 func (h *CatalogHandler) HandleGet(w http.ResponseWriter, r *http.Request) {
-	// Parse pagination
 	limitStr := r.URL.Query().Get("limit")
 	offsetStr := r.URL.Query().Get("offset")
 
@@ -76,7 +75,6 @@ func (h *CatalogHandler) HandleGet(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 
-	// Parse filters
 	category := r.URL.Query().Get("category")
 	priceLessThanStr := r.URL.Query().Get("priceLessThan")
 
@@ -98,7 +96,6 @@ func (h *CatalogHandler) HandleGet(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Map response
 	products := make([]ProductDTO, len(res))
 	for i, p := range res {
 		products[i] = ProductDTO{

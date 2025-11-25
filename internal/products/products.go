@@ -1,7 +1,7 @@
 package products
 
 import (
-	"github.com/mytheresa/go-hiring-challenge/internal/categories"
+	"github.com/mytheresa/internal/categories"
 	"github.com/shopspring/decimal"
 )
 
